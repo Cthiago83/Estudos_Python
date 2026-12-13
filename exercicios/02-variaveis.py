@@ -4,10 +4,9 @@
 nome = "Thiago"
 cidade = "Brasília-DF"
 estudo = "Python"
+idade = 42
 
 print("Meu nome é", nome)
 print("Moro em", cidade)
 print("Estou estudando", estudo)
-
-# Desafio: troque os valores acima pelos seus dados
-# e acrescente uma variável com sua idade.
+print("Tenho", idade, "anos")
