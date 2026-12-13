@@ -6,7 +6,7 @@ Repositório dos meus estudos e exercícios de Python.
 
 - [x] Variáveis e tipos de dados
 - [x] Condições (if / else)
-- [ ] Laços de repetição (for / while)
+- [x] Laços de repetição (for / while)
 - [ ] Listas e dicionários
 - [ ] Funções
 - [ ] Arquivos
