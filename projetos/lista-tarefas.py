@@ -17,8 +17,8 @@ def adicionar_tarefa(tarefa):
 adicionar_tarefa("Estudar Python")
 adicionar_tarefa("Jogar com a Maria Luiza")
 adicionar_tarefa("Mandar bom dia para a mãe")
+adicionar_tarefa("Assistir ao jogo do São Paulo")
 
 print("\nMinhas tarefas:")
 mostrar_tarefas()
-
-# Desafio: quantas tarefas tem na lista?
+print("Total:", len(tarefas), "tarefas")
