@@ -6,5 +6,4 @@ def cumprimentar(nome):
 
 cumprimentar("Thiago")
 cumprimentar("Maria Luiza")
-
-# Desafio: chame a função com outro nome.
+cumprimentar("Marli")
