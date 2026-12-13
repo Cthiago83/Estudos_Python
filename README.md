@@ -10,8 +10,10 @@ Repositório dos meus estudos e exercícios de Python.
 - [x] Listas e dicionários
 - [x] Funções
 - [x] Arquivos
-- [ ] Projetos práticos
+- [x] Projetos práticos
 
 ## Como estou estudando
 
 Um passo de cada vez, com exercícios pequenos e constantes.
+
+Roteiro básico completo em dezembro de 2026! 🎉
