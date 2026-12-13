@@ -9,7 +9,7 @@ Repositório dos meus estudos e exercícios de Python.
 - [x] Laços de repetição (for / while)
 - [x] Listas e dicionários
 - [x] Funções
-- [ ] Arquivos
+- [x] Arquivos
 - [ ] Projetos práticos
 
 ## Como estou estudando
