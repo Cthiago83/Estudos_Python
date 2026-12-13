@@ -4,8 +4,8 @@ Repositório dos meus estudos e exercícios de Python.
 
 ## Roteiro
 
-- [ ] Variáveis e tipos de dados
-- [ ] Condições (if / else)
+- [x] Variáveis e tipos de dados
+- [x] Condições (if / else)
 - [ ] Laços de repetição (for / while)
 - [ ] Listas e dicionários
 - [ ] Funções
