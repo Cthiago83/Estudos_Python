@@ -8,7 +8,7 @@ Repositório dos meus estudos e exercícios de Python.
 - [x] Condições (if / else)
 - [x] Laços de repetição (for / while)
 - [x] Listas e dicionários
-- [ ] Funções
+- [x] Funções
 - [ ] Arquivos
 - [ ] Projetos práticos
 
