@@ -23,6 +23,7 @@ Roteiro básico completo em dezembro de 2026! 🎉
 | [jogo-adivinhacao.py](projetos/jogo-adivinhacao.py) | Jogo de adivinhar o número |
 | [lista-tarefas.py](projetos/lista-tarefas.py) | Lista de tarefas no terminal |
 | [ia-pergunta.py](projetos/ia-pergunta.py) | Perguntas para IA usando LangChain + Gemini (chave lida de arquivo .env local) |
+| [ia-calculadora.py](projetos/ia-calculadora.py) | Agente de IA com ferramenta de calculadora e limite de passos (LangChain + Gemini) |
 
 ## Como estou estudando
 
@@ -30,4 +31,4 @@ Um passo de cada vez, com exercícios pequenos e constantes.
 
 ## ⏭️ Próximo passo
 
-Rodar o `ia-pergunta.py` e evoluir o projeto: adicionar uma ferramenta de calculadora para a IA usar, com limite de iterações.
+Evoluir o agente: conversa contínua com memória ou uma nova ferramenta.
