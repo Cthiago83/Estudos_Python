@@ -18,9 +18,12 @@ def montar_pergunta(tema, pergunta):
 def perguntar_ia(texto):
     if not os.environ.get("GOOGLE_API_KEY"):
         return "(ainda sem chave: crie o arquivo .env com GOOGLE_API_KEY=sua_chave)"
-    modelo = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
+    modelo = ChatGoogleGenerativeAI(model="gemini-3.6-flash")
     resposta = modelo.invoke(texto)
-    return resposta.content
+    conteudo = resposta.content
+    if isinstance(conteudo, list):
+        return "".join(bloco.get("text", "") if isinstance(bloco, dict) else str(bloco) for bloco in conteudo)
+    return conteudo
 
 if __name__ == "__main__":
     texto = montar_pergunta("listas em Python", "para que serve o indice zero?")
